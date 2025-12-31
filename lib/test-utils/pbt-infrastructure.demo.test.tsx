@@ -113,7 +113,7 @@ describe("PBT Infrastructure Demo - SectionHeading", () => {
 
           if (gradient) {
             // Should have gradient classes
-            expect(heading?.className).toContain("bg-gradient-to-r");
+            expect(heading?.className).toContain("bg-linear-to-r");
             expect(heading?.className).toContain("bg-clip-text");
           } else {
             // Should have foreground color class

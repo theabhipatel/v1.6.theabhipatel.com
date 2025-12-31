@@ -47,7 +47,7 @@ export default function ProjectsPreview({
               <Link href={`/projects/${project.slug}`}>
                 <div className="bg-card border border-border rounded-lg overflow-hidden hover:border-primary/50 transition-all duration-300 h-full flex flex-col">
                   {/* Project Image Placeholder */}
-                  <div className="h-48 bg-gradient-to-br from-blue-500/20 to-indigo-600/20 flex items-center justify-center">
+                  <div className="h-48 bg-linear-to-br from-blue-500/20 to-indigo-600/20 flex items-center justify-center">
                     <span className="text-6xl opacity-50">💻</span>
                   </div>
 

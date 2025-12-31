@@ -29,7 +29,7 @@ export function ExperienceTimeline({ experiences }: ExperienceTimelineProps) {
     <>
       <div className="relative max-w-4xl mx-auto">
         {/* Vertical timeline line */}
-        <div className="absolute left-8 top-0 bottom-0 w-0.5 bg-gradient-to-b from-brand-blue-500 via-brand-indigo-500 to-brand-blue-500 opacity-30" />
+        <div className="absolute left-8 top-0 bottom-0 w-0.5 bg-linear-to-b from-brand-blue-500 via-brand-indigo-500 to-brand-blue-500 opacity-30" />
 
         <div className="space-y-8">
           {experiences.map((experience) => {
@@ -38,7 +38,7 @@ export function ExperienceTimeline({ experiences }: ExperienceTimelineProps) {
             return (
               <div key={experience.id} className="relative pl-20 group">
                 {/* Timeline dot */}
-                <div className="absolute left-6 top-6 w-4 h-4 rounded-full bg-gradient-to-br from-brand-blue-500 to-brand-indigo-500 ring-4 ring-background shadow-lg shadow-brand-blue-500/20 group-hover:shadow-brand-blue-500/40 transition-shadow" />
+                <div className="absolute left-6 top-6 w-4 h-4 rounded-full bg-linear-to-br from-brand-blue-500 to-brand-indigo-500 ring-4 ring-background shadow-lg shadow-brand-blue-500/20 group-hover:shadow-brand-blue-500/40 transition-shadow" />
 
                 {/* Company logo placeholder */}
                 {experience.companyLogo && (
@@ -61,7 +61,7 @@ export function ExperienceTimeline({ experiences }: ExperienceTimelineProps) {
                   {/* Header */}
                   <div className="flex items-start justify-between gap-4 mb-3">
                     <div className="flex-1">
-                      <h3 className="text-xl font-bold bg-gradient-to-r from-brand-blue-400 to-brand-indigo-400 bg-clip-text text-transparent">
+                      <h3 className="text-xl font-bold bg-linear-to-r from-brand-blue-400 to-brand-indigo-400 bg-clip-text text-transparent">
                         {experience.role}
                       </h3>
                       <p className="text-lg font-semibold text-foreground mt-1">
@@ -130,7 +130,7 @@ export function ExperienceTimeline({ experiences }: ExperienceTimelineProps) {
                             key={idx}
                             className="flex items-start gap-3 text-sm text-muted-foreground"
                           >
-                            <span className="mt-1.5 w-1.5 h-1.5 rounded-full bg-brand-blue-500 flex-shrink-0" />
+                            <span className="mt-1.5 w-1.5 h-1.5 rounded-full bg-brand-blue-500 shrink-0" />
                             <span>{achievement}</span>
                           </li>
                         ))}

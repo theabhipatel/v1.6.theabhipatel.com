@@ -18,7 +18,7 @@ describe("SectionHeading", () => {
       <SectionHeading title="Test Title" gradient={true} />
     );
     const heading = container.querySelector("h2");
-    expect(heading?.className).toContain("bg-gradient-to-r");
+    expect(heading?.className).toContain("bg-linear-to-r");
     expect(heading?.className).toContain("from-brand-blue-500");
     expect(heading?.className).toContain("to-brand-indigo-500");
   });

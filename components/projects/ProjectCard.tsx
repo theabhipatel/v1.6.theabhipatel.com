@@ -23,7 +23,7 @@ export default function ProjectCard({ project, index = 0 }: ProjectCardProps) {
       <Link href={`/projects/${project.slug}`}>
         <div className="relative h-full flex flex-col rounded-lg bg-card border border-border overflow-hidden hover:border-primary/50 transition-all duration-300 cursor-pointer">
           {/* Hover glow effect */}
-          <div className="absolute inset-0 bg-gradient-to-br from-primary/10 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 pointer-events-none z-10" />
+          <div className="absolute inset-0 bg-linear-to-br from-primary/10 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 pointer-events-none z-10" />
 
           {/* Project Image */}
           <div className="relative w-full h-48 overflow-hidden bg-muted">

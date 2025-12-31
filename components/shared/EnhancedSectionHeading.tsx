@@ -35,7 +35,7 @@ export function EnhancedSectionHeading({
   const titleClasses = cn(
     "text-3xl md:text-4xl lg:text-5xl font-bold font-orbitron tracking-tight",
     gradientText
-      ? "bg-gradient-to-r from-[hsl(var(--brand-blue-500))] to-[hsl(var(--brand-indigo-500))] bg-clip-text text-transparent"
+      ? "bg-linear-to-r from-[hsl(var(--brand-blue-500))] to-[hsl(var(--brand-indigo-500))] bg-clip-text text-transparent"
       : "text-foreground"
   );
 
@@ -133,7 +133,7 @@ export function EnhancedSectionHeading({
 
           <div className="flex items-center gap-3">
             {icon && (
-              <motion.div className="flex-shrink-0" variants={itemVariants}>
+              <motion.div className="shrink-0" variants={itemVariants}>
                 {icon}
               </motion.div>
             )}
@@ -186,7 +186,7 @@ export function EnhancedSectionHeading({
 
       {!decorative && (
         <motion.div className="flex items-center gap-3" variants={itemVariants}>
-          {icon && <div className="flex-shrink-0">{icon}</div>}
+          {icon && <div className="shrink-0">{icon}</div>}
           <h2 className={titleClasses}>{cleanTitle}</h2>
         </motion.div>
       )}

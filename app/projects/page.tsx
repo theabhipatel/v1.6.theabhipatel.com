@@ -82,7 +82,7 @@ export default function ProjectsPage() {
                 onChange={(e) =>
                   setSortBy(e.target.value as "newest" | "oldest" | "featured")
                 }
-                className="px-3 py-2 rounded-md bg-card border border-border text-sm focus:outline-none focus:ring-2 focus:ring-primary"
+                className="px-3 py-2 rounded-md bg-card border border-border text-sm focus:outline-hidden focus:ring-2 focus:ring-primary"
               >
                 <option value="newest">Newest First</option>
                 <option value="oldest">Oldest First</option>
@@ -102,7 +102,7 @@ export default function ProjectsPage() {
                 id="filter"
                 value={filterTech}
                 onChange={(e) => setFilterTech(e.target.value)}
-                className="px-3 py-2 rounded-md bg-card border border-border text-sm focus:outline-none focus:ring-2 focus:ring-primary"
+                className="px-3 py-2 rounded-md bg-card border border-border text-sm focus:outline-hidden focus:ring-2 focus:ring-primary"
               >
                 <option value="all">All Technologies</option>
                 {allTechnologies.map((tech) => (

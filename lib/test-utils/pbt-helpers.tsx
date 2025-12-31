@@ -31,7 +31,7 @@ export const generators = {
       fc.constant(""),
       fc.constant("text-blue-500"),
       fc.constant("flex items-center justify-center"),
-      fc.constant("bg-gradient-to-r from-blue-500 to-indigo-500"),
+      fc.constant("bg-linear-to-r from-blue-500 to-indigo-500"),
       fc.string({ minLength: 0, maxLength: 100 })
     ),
 

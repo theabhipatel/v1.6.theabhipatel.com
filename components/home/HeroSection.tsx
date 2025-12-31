@@ -95,7 +95,7 @@ export default function HeroSection({
             transition={{ duration: 0.5, delay: 0.1 }}
             className="mb-6 sm:mb-8"
           >
-            <span className="inline-flex items-center gap-2 px-4 py-2 sm:px-5 sm:py-2.5 rounded-full bg-brand-blue-500/10 backdrop-blur-sm border border-brand-blue-500/20 text-brand-blue-400 text-xs sm:text-sm font-medium">
+            <span className="inline-flex items-center gap-2 px-4 py-2 sm:px-5 sm:py-2.5 rounded-full bg-brand-blue-500/10 backdrop-blur-xs border border-brand-blue-500/20 text-brand-blue-400 text-xs sm:text-sm font-medium">
               <span className="relative flex h-2 w-2">
                 <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-brand-blue-400 opacity-75"></span>
                 <span className="relative inline-flex rounded-full h-2 w-2 bg-brand-blue-500"></span>
@@ -112,7 +112,7 @@ export default function HeroSection({
             className="text-5xl sm:text-6xl md:text-7xl lg:text-8xl xl:text-9xl font-black mb-4 sm:mb-6 leading-[1.1] tracking-tight"
           >
             <span
-              className="block relative bg-clip-text text-transparent bg-gradient-to-r from-brand-blue-400 via-brand-indigo-500 to-brand-blue-600"
+              className="block relative bg-clip-text text-transparent bg-linear-to-r from-brand-blue-400 via-brand-indigo-500 to-brand-blue-600"
               style={{
                 backgroundSize: "200% auto",
               }}
@@ -122,7 +122,7 @@ export default function HeroSection({
 
               {/* Flowing flame gradient overlay */}
               <span
-                className="absolute inset-0 bg-clip-text text-transparent bg-gradient-to-r from-transparent via-brand-indigo-800/70 to-transparent animate-flame-flow"
+                className="absolute inset-0 bg-clip-text text-transparent bg-linear-to-r from-transparent via-brand-indigo-800/70 to-transparent animate-flame-flow"
                 style={{
                   backgroundSize: "200% 100%",
                   mixBlendMode: "overlay",
@@ -173,15 +173,15 @@ export default function HeroSection({
               {/* Animated glowing border runner */}
               <span className="absolute inset-0 rounded-lg overflow-hidden">
                 <span className="absolute inset-[-2px] animate-border-run">
-                  <span className="absolute w-[40%] h-[2px] top-0 left-0 bg-gradient-to-r from-transparent via-cyan-400 to-transparent"></span>
-                  <span className="absolute w-[2px] h-[40%] top-0 right-0 bg-gradient-to-b from-transparent via-cyan-400 to-transparent"></span>
-                  <span className="absolute w-[40%] h-[2px] bottom-0 right-0 bg-gradient-to-l from-transparent via-cyan-400 to-transparent"></span>
-                  <span className="absolute w-[2px] h-[40%] bottom-0 left-0 bg-gradient-to-t from-transparent via-cyan-400 to-transparent"></span>
+                  <span className="absolute w-[40%] h-[2px] top-0 left-0 bg-linear-to-r from-transparent via-cyan-400 to-transparent"></span>
+                  <span className="absolute w-[2px] h-[40%] top-0 right-0 bg-linear-to-b from-transparent via-cyan-400 to-transparent"></span>
+                  <span className="absolute w-[40%] h-[2px] bottom-0 right-0 bg-linear-to-l from-transparent via-cyan-400 to-transparent"></span>
+                  <span className="absolute w-[2px] h-[40%] bottom-0 left-0 bg-linear-to-t from-transparent via-cyan-400 to-transparent"></span>
                 </span>
               </span>
 
               {/* Animated background on hover */}
-              <span className="absolute inset-0 w-full h-full bg-gradient-to-r from-brand-indigo-700 to-brand-blue-600 opacity-0 group-hover:opacity-100 transition-opacity duration-300"></span>
+              <span className="absolute inset-0 w-full h-full bg-linear-to-r from-brand-indigo-700 to-brand-blue-600 opacity-0 group-hover:opacity-100 transition-opacity duration-300"></span>
 
               {/* DevOps Pipeline Icon */}
               <svg
@@ -224,18 +224,18 @@ export default function HeroSection({
               {/* Animated glowing border runner - different pattern */}
               <span className="absolute inset-0 rounded-lg">
                 <span className="absolute inset-[-2px] animate-border-run-reverse">
-                  <span className="absolute w-[50%] h-[2px] top-0 right-0 bg-gradient-to-l from-transparent via-brand-blue-500 to-transparent"></span>
-                  <span className="absolute w-[2px] h-[50%] bottom-0 right-0 bg-gradient-to-t from-transparent via-brand-blue-500 to-transparent"></span>
-                  <span className="absolute w-[50%] h-[2px] bottom-0 left-0 bg-gradient-to-r from-transparent via-brand-blue-500 to-transparent"></span>
-                  <span className="absolute w-[2px] h-[50%] top-0 left-0 bg-gradient-to-b from-transparent via-brand-blue-500 to-transparent"></span>
+                  <span className="absolute w-[50%] h-[2px] top-0 right-0 bg-linear-to-l from-transparent via-brand-blue-500 to-transparent"></span>
+                  <span className="absolute w-[2px] h-[50%] bottom-0 right-0 bg-linear-to-t from-transparent via-brand-blue-500 to-transparent"></span>
+                  <span className="absolute w-[50%] h-[2px] bottom-0 left-0 bg-linear-to-r from-transparent via-brand-blue-500 to-transparent"></span>
+                  <span className="absolute w-[2px] h-[50%] top-0 left-0 bg-linear-to-b from-transparent via-brand-blue-500 to-transparent"></span>
                 </span>
               </span>
 
               {/* Mesh gradient background */}
-              <span className="absolute inset-0 bg-gradient-to-br from-brand-blue-500/10 via-brand-indigo-500/5 to-transparent backdrop-blur-sm border border-brand-blue-500/20 rounded-lg"></span>
+              <span className="absolute inset-0 bg-linear-to-br from-brand-blue-500/10 via-brand-indigo-500/5 to-transparent backdrop-blur-xs border border-brand-blue-500/20 rounded-lg"></span>
 
               {/* Hover effect - animated mesh */}
-              <span className="absolute inset-0 bg-gradient-to-tr from-brand-blue-500/20 via-brand-indigo-500/10 to-brand-blue-500/20 opacity-0 group-hover:opacity-100 transition-opacity duration-500 rounded-lg"></span>
+              <span className="absolute inset-0 bg-linear-to-tr from-brand-blue-500/20 via-brand-indigo-500/10 to-brand-blue-500/20 opacity-0 group-hover:opacity-100 transition-opacity duration-500 rounded-lg"></span>
 
               {/* DevOps Cloud Icon */}
               <svg

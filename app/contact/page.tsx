@@ -51,7 +51,7 @@ export default function ContactPage() {
               <h3 className="text-2xl font-bold font-orbitron">
                 Contact Information
               </h3>
-              <div className="p-6 bg-gray-800/30 border border-gray-700/50 rounded-lg backdrop-blur-sm">
+              <div className="p-6 bg-gray-800/30 border border-gray-700/50 rounded-lg backdrop-blur-xs">
                 <p className="text-sm text-muted-foreground mb-2">Email</p>
                 <a
                   href={`mailto:${contactInfo.email}`}
@@ -74,7 +74,7 @@ export default function ContactPage() {
                     href={link.url}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="flex items-center gap-4 p-4 bg-gray-800/30 border border-gray-700/50 rounded-lg backdrop-blur-sm
+                    className="flex items-center gap-4 p-4 bg-gray-800/30 border border-gray-700/50 rounded-lg backdrop-blur-xs
                       hover:bg-gray-800/50 hover:border-brand-blue-500/50 
                       transition-all duration-200 group"
                   >

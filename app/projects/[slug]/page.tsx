@@ -80,7 +80,7 @@ export default async function ProjectDetailPage({
 
           {/* Project Header */}
           <header className="mb-12">
-            <h1 className="text-4xl md:text-5xl font-bold mb-4 bg-gradient-to-r from-primary to-blue-400 bg-clip-text text-transparent">
+            <h1 className="text-4xl md:text-5xl font-bold mb-4 bg-linear-to-r from-primary to-blue-400 bg-clip-text text-transparent">
               {project.title}
             </h1>
             <p className="text-xl text-muted-foreground mb-6">

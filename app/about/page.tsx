@@ -33,8 +33,8 @@ export default function AboutPage() {
           {/* Introduction Section */}
           <section className="flex flex-col md:flex-row gap-8 items-center">
             {aboutData.profileImage && (
-              <div className="relative w-48 h-48 md:w-64 md:h-64 flex-shrink-0">
-                <div className="absolute inset-0 bg-gradient-to-br from-brand-blue-500 to-brand-indigo-500 rounded-2xl blur-xl opacity-30" />
+              <div className="relative w-48 h-48 md:w-64 md:h-64 shrink-0">
+                <div className="absolute inset-0 bg-linear-to-br from-brand-blue-500 to-brand-indigo-500 rounded-2xl blur-xl opacity-30" />
                 <Image
                   src={aboutData.profileImage}
                   alt="Abhi Patel Profile"
@@ -55,7 +55,7 @@ export default function AboutPage() {
 
           {/* Background Section */}
           <section className="space-y-6">
-            <h3 className="text-2xl md:text-3xl font-bold font-orbitron bg-gradient-to-r from-brand-blue-500 to-brand-indigo-500 bg-clip-text text-transparent">
+            <h3 className="text-2xl md:text-3xl font-bold font-orbitron bg-linear-to-r from-brand-blue-500 to-brand-indigo-500 bg-clip-text text-transparent">
               Background
             </h3>
             <div className="space-y-4">
@@ -72,7 +72,7 @@ export default function AboutPage() {
 
           {/* Interests Section */}
           <section className="space-y-6">
-            <h3 className="text-2xl md:text-3xl font-bold font-orbitron bg-gradient-to-r from-brand-blue-500 to-brand-indigo-500 bg-clip-text text-transparent">
+            <h3 className="text-2xl md:text-3xl font-bold font-orbitron bg-linear-to-r from-brand-blue-500 to-brand-indigo-500 bg-clip-text text-transparent">
               Interests & Passions
             </h3>
             <ul className="grid grid-cols-1 md:grid-cols-2 gap-4">
@@ -81,9 +81,7 @@ export default function AboutPage() {
                   key={index}
                   className="flex items-start gap-3 text-base md:text-lg text-muted-foreground"
                 >
-                  <span className="text-brand-blue-500 mt-1 flex-shrink-0">
-                    ▹
-                  </span>
+                  <span className="text-brand-blue-500 mt-1 shrink-0">▹</span>
                   <span>{interest}</span>
                 </li>
               ))}

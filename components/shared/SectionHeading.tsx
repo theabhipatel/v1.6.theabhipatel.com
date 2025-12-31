@@ -24,7 +24,7 @@ export function SectionHeading({
   const titleClasses = cn(
     "text-3xl md:text-4xl lg:text-5xl font-bold font-orbitron tracking-tight",
     gradient &&
-      "bg-gradient-to-r from-brand-blue-500 to-brand-indigo-500 bg-clip-text text-transparent",
+      "bg-linear-to-r from-brand-blue-500 to-brand-indigo-500 bg-clip-text text-transparent",
     !gradient && "text-foreground"
   );
 
